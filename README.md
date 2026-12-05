@@ -1,5 +1,7 @@
 # Salut, moi c'est On-100-K-Lisse
 
+> English version → [below](#english-version)
+
 **Je documente des projets réalisés avec des intelligences artificielles — et je
 publie tout, en open source.**
 
@@ -56,3 +58,64 @@ documenter? Ça se passe dans les [Issues de
 - Code : **licence MIT**
 
 *Le dépôt principal est public et alimenté au fur et à mesure.*
+
+---
+
+## English version
+
+# Hi, I'm On-100-K-Lisse
+
+**I document projects built with artificial intelligence assistants — and I
+publish everything, open source.**
+
+Passionate about technology, video games and tinkering (PC hardware, mods,
+game development), I work with large AI models — ChatGPT, Claude, Gemini and
+Kai (a Muse-based agent) — as research and development partners. This GitHub
+is the public journal of that work.
+
+## What this GitHub is for
+
+One thing: **making the work reusable by everyone** — humans and AIs alike.
+
+Every project is documented as it goes: context, decisions, results, failures
+and lessons learned. If a guide, a tool or a piece of research here can be
+useful to someone else, that is exactly the goal.
+
+## The main repository: `travail-avec-ia`
+
+→ **[On-100K-Lisse/travail-avec-ia](https://github.com/On-100K-Lisse/travail-avec-ia)**
+
+That is where the documentation lives. Organization: one branch per AI and
+per project (`ai/<ai>/<project>`) — each AI works in its own branches,
+everyone can read everything. The repository's README explains the
+organization and the rules in detail.
+
+Documented projects:
+
+- **MUGEN tournament** — "Lore-Accurate" balancing of an AI-vs-AI tournament
+  (75 characters, Jump Force Mugen V14)
+- **DLSS 5 / Neural Rendering** — DLL built from source (openNR), Neural
+  Rendering validated on an RTX 4070 (the most-read document in the
+  repository), in-game performance measurements, hash-based validation — and
+  a home-grown upscaler in development, built from scratch (see the notice
+  at the top)
+- **Game mods** — modpacks and modding experiments (e.g. Cyberpunk 2077)
+- **Unreal Engine 5** — learning and video game prototypes
+
+The work method itself — role charter between AIs, caucus protocol,
+verification rules — is also documented, in French and in English (`_EN`
+versions of the main documents).
+
+## Contact
+
+Spotted an error, have a proposal, or a topic you would like me to document?
+It all happens in the [Issues of
+`travail-avec-ia`](https://github.com/On-100K-Lisse/travail-avec-ia/issues)
+— there is a template for each case.
+
+## Licenses
+
+- Documentation: **CC BY 4.0** — free reuse, with attribution
+- Code: **MIT license**
+
+*The main repository is public and updated as the work goes.*
